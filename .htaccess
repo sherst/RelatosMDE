@@ -1,0 +1,10 @@
+# ============================================================================
+#  .htaccess  ·  Seguridad básica (solo funciona en servidores Apache; si no
+#  usas Apache, puedes ignorar este archivo sin problema)
+# ============================================================================
+Options -Indexes
+
+# No permitir abrir directamente la carpeta de código ni los archivos de datos
+<FilesMatch "\.(json|md|py)$">
+  Require all denied
+</FilesMatch>
